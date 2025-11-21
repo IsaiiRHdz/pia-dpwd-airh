@@ -1,0 +1,16 @@
+<div class="container">
+    <h1>Directiva ngIf/else </h1>
+    <img src="https://picsum.photos/id/237/1760/1200" alt="">
+    <ng-template #aviso>
+    <input type="button" value="Más Información" class="info" (click)="MostrarInfo = true">
+    </ng-template>
+     <div class="card" *ngIf="MostrarInfo; else aviso ">
+    <h1>Mascotas <input type="button" value="X" class="cerrar"
+    (click)="MostrarInfo = false"></h1>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Commodi,
+    debitis incidunt culpa nunquan aperian ocaecati eligendi blanditiis
+    magni dolore autem natus, illol temporibus sunt, impedit a Cumque quia
+    nihil dignissimos Lorem ipsum, dolor sit amet consectetur adipisicing
+    elit.
+    Iure voluptatem unde dignissimos nemo, suscipit tenetur quidem velit
+    laborum quod, quibusdam debitis nostrum, ducimus </p> </div></div>

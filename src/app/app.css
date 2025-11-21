@@ -1,0 +1,41 @@
+.menu ul {
+  list-style: none;
+  display: flex;
+  background: #333;
+  padding: 0;
+  margin: 0;
+}
+
+.menu > ul > li {
+  position: relative;
+}
+
+.menu a {
+  color: white;
+  padding: 14px 20px;
+  display: block;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background: #444;
+}
+
+/* Submenús */
+.submenu ul {
+  position: absolute;
+  background: #333;
+  display: none;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  min-width: 180px;
+}
+
+.submenu:hover ul {
+  display: block;
+}
+
+.submenu ul li a:hover {
+  background: #555;
+}
